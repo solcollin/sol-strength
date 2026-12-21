@@ -1,4 +1,11 @@
-# SOL STRENGTH 3.0
+# SOL STRENGTH 3.1
+
+## Version 3.1: pick any routine on any day
+
+Routines are no longer tied to weekdays. Once setup is complete, every time the app opens it shows **“What are we training today?”** with each routine — Chest & Arms, Legs & Back, Shoulders, Chest & Arms, Quad-Focused Legs, Back & Arms, and Recovery — and a **days since last trained** label next to it (for example `Today`, `1 day ago`, `3 days ago`, `Never trained`). Tap a routine to train it that day. Use **← What are we training today?** on the workout screen, or the **Workout** tab, to choose a different routine. The routines, exercises, sets/reps and 5/3/1 programming are unchanged; the 5/3/1 cycle and week still follow the calendar from your program start date.
+
+Existing data migrates automatically: saved sessions, history, maxes and settings are kept, and each previously logged day keeps the routine it recorded. Switching a day that already has logged sets to a different routine asks for confirmation first. One session is stored per date, as before.
+
 
 A zero-cost, offline-first iPhone workout tracker: dark UI with hunter-green accents, no login, no analytics, no subscriptions, no custom domain and no App Store publishing.
 
@@ -19,7 +26,7 @@ Training max = **90% of entered 1RM**. All working percentages below use *traini
 
 This is the user's requested three-week 5/3/1 template. It does not automatically add BBB or a fourth deload week. Program start date, gym increment, training maxes by cycle, and percentage template are editable in Settings. The training-max increase between cycles is **manual** rather than an unapproved auto-increment.
 
-## Weekly schedule (editable in setup)
+## Original weekly schedule (reference only — routines are no longer locked to weekdays)
 
 | Day | Workout |
 | --- | --- |
@@ -36,10 +43,10 @@ All accessories, including the frequently prescribed bicep work, stay as request
 ### One-time setup
 
 1. On the first opening, tap **Start New Program**.
-2. Select **November 22, 2026** as the start date (already defaulted) and review the five training days/workout assignments.
+2. Select **November 22, 2026** as the start date (already defaulted) and review your routines. Routines are not assigned to weekdays.
 3. Enter your four 100% one-rep maxes: Bench Press, Deadlift, Overhead Press and Squat. For an estimated 1RM, open **Need to estimate a 1RM from a working set?**, enter weight and reps and tap **Calculate and fill 1RMs**.
-4. Tap **Start 5/3/1** to finish setup. The first workout is Chest & Arms on Sunday, November 22. Before the start date, the app displays a countdown/preview instead of a session.
-5. After setup, the Workout tab opens to the current calendar day's assigned training or recovery. Use the date navigation to view future days. Log working sets, notes, and completed sessions as usual.
+4. Tap **Start 5/3/1** to finish setup. Before the start date, picking a routine opens your first session on the start date.
+5. After setup, the Workout tab opens to **What are we training today?** Choose any routine; the days since you last trained it appear beside each option. Use the date navigation to view or log another date. Log working sets, notes, and completed sessions as usual.
 
 ## Deploy/update for free using GitHub Pages
 
@@ -59,8 +66,8 @@ When migrating an *unstarted* 2.0 schedule with the original November 19 default
 
 - `index.html`: accessible, mobile-first UI shell
 - `styles.css`: layout and hunter-green theme
-- `app.js`: onboarding, calendar, training cycle, 5/3/1 weights, set logging, records, local storage and JSON backups
-- `sw.js`: offline service worker, cache version 3.0.0
+- `app.js`: onboarding, routine picker with days-since-last-trained, calendar, training cycle, 5/3/1 weights, set logging, records, local storage and JSON backups
+- `sw.js`: offline service worker, cache version 3.1.0
 - `manifest.webmanifest`: PWA metadata
 - `icon-192.png`, `icon-512.png`, `apple-touch-icon.png`: iPhone icons
 
